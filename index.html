@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>GenSpark活用実践チェックリスト</title>
+<style>
+body{margin:0;font-family:-apple-system,"Hiragino Sans",sans-serif;color:#1d2433;background:#f4f6fb;line-height:1.7}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px}
+header{background:#1a2344;color:#fff;padding:22px 0} header h1{font-size:1.35rem;margin:0 0 4px} header p{margin:0;font-size:.9rem;opacity:.85}
+section{background:#fff;border-radius:10px;padding:16px 18px;margin:16px 0} h2{font-size:1.1rem;margin:0 0 8px;color:#1a2344}
+.dl{display:block;text-align:center;background:#2563eb;color:#fff;text-decoration:none;font-weight:700;padding:14px;border-radius:8px}
+ul{padding-left:1.2em} ul.ck{list-style:none;padding:0} ul.ck li{padding:6px 0;border-bottom:1px solid #e3e7f0}
+ul.ck input{width:20px;height:20px;vertical-align:middle;margin-right:6px}
+button{font:inherit;padding:6px 12px;border:1px solid #1a2344;background:#fff;border-radius:6px}
+footer{font-size:.8rem;color:#555;padding:8px 0 28px}
+</style></head><body>
+<header><div class="wrap"><h1>GenSpark活用実践チェックリスト</h1><p>『Genspark（ジェンスパーク）の衝撃：みんな知らない驚愕の稼ぎ方』読者特典</p></div></header>
+<main class="wrap">
+<section><h2>書き込み用のPDF（A4・7ページ）</h2>
+<p>印刷してペンで書き込むワークシートです。表紙・シート1〜5・総まとめの10チェックが入っています。</p>
+<a class="dl" href="files/bonus_worksheet.pdf" download>ワークシート（PDF）をダウンロード</a></section>
+<section><h2>シートの内容</h2><ul><li><strong>シート1 サブスク整理シート</strong><br>今契約中のAIツールの月額を書き出し、GenSparkに乗り換えたときに浮く額を見積もります。</li><li><strong>シート2 クリエイティブ着手シート</strong><br>デザイン・開発・スライドのどれから始めるかを決め、最初の指示文を用意します。</li><li><strong>シート3 動画量産シート</strong><br>作りたい動画のテーマと、投稿の頻度の目標を決めます。</li><li><strong>シート4 秘書化シート</strong><br>AIに任せたい雑務を3つ選び、連携するアカウントを決めます。</li><li><strong>シート5 ディレクター宣言シート</strong><br>自分専用の「ハブ」を設計し、AIの育て方を宣言します。</li></ul></section>
+<section><h2>AI迷子脱出10チェック</h2>
+<p>実践できた項目にチェックを入れてください。チェックは、この端末のこのブラウザの中にだけ残ります（ほかの端末や他の人には共有されません）。</p>
+<ul class="ck"><li><label><input type="checkbox" data-i="0"> 今契約しているAIツールと月額を書き出した（シート1）</label></li><li><label><input type="checkbox" data-i="1"> GenSparkで試すプランを決めた（シート1）</label></li><li><label><input type="checkbox" data-i="2"> AIデザイナー／デベロッパー／スライドのどれかを選んだ（シート2）</label></li><li><label><input type="checkbox" data-i="3"> GenSparkへの最初の指示文を用意した（シート2）</label></li><li><label><input type="checkbox" data-i="4"> 作りたい動画のテーマを決めた（シート3）</label></li><li><label><input type="checkbox" data-i="5"> 投稿頻度の目標を設定した（シート3）</label></li><li><label><input type="checkbox" data-i="6"> 任せたい雑務を3つ選んだ（シート4）</label></li><li><label><input type="checkbox" data-i="7"> 連携するアカウントを決めた（シート4）</label></li><li><label><input type="checkbox" data-i="8"> 自分専用の「ハブ」を最低1つ設計した（シート5）</label></li><li><label><input type="checkbox" data-i="9"> 「ディレクター宣言」を書いた（シート5）</label></li></ul>
+<p>実践できた数：<strong id="n">0</strong> ／ 10　<button type="button" id="r">チェックをすべて外す</button></p></section>
+<section><h2>本の使い方・特典のご連絡</h2>
+<p>特典の受け取りや本の使い方、誤記のご連絡は、本書の巻末にある公式LINEからお知らせください。</p></section>
+</main>
+<footer><div class="wrap">この特典は本書の補足資料です。収入を約束するものではありません。サービスの機能・料金・名称は変わることがあるため、実際に使う前に公式サイトで最新の情報をご確認ください。配布方法は予告なく変更・終了する場合があります。</div></footer>
+<script>
+(function(){var K="genspark-shogeki-bonus-v1",bx=document.querySelectorAll("input[data-i]"),s={};
+try{s=JSON.parse(localStorage.getItem(K)||"{}")}catch(e){}
+function c(){var n=0;bx.forEach(function(b){if(b.checked)n++});document.getElementById("n").textContent=n}
+function save(){var o={};bx.forEach(function(b){if(b.checked)o[b.dataset.i]=1});try{localStorage.setItem(K,JSON.stringify(o))}catch(e){}c()}
+bx.forEach(function(b){b.checked=!!s[b.dataset.i];b.addEventListener("change",save)});
+document.getElementById("r").addEventListener("click",function(){bx.forEach(function(b){b.checked=false});save()});c()})();
+</script></body></html>
